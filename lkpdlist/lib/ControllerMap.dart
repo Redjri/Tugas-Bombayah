@@ -5,7 +5,7 @@ import 'package:get/get.dart';
 
 class controllermap extends GetxController {
   //soal 1
-  var categories = <String, String> {
+  var categories = <String, String>{
     "KAT01": "Pakaian",
     "KAT02": "Elektronik",
     "KAT03": "Makanan"

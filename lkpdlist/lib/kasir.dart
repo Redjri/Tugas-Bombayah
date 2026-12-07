@@ -44,7 +44,7 @@ class AntrianKasir extends StatelessWidget {
                     () => ListView.builder(
                     shrinkWrap: true,
                     itemCount: c.antrian.length,
-                    itemBuilder: (context, i) => ListTile(
+                    itemBuilder: (_, i) => ListTile(
                       title: Text(c.antrian[i].toString()),
                     )
                 )

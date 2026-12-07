@@ -54,7 +54,6 @@ class ReadForm extends StatelessWidget {
                         IconButton(
                             onPressed: () {
                               ucr.HapusDataUser(ucr.ListDataUser.value[i].id!);
-                              Get.back();
                             },
                             icon: Icon(Icons.delete)
                         )

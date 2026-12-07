@@ -23,7 +23,7 @@ class tamod extends StatelessWidget {
                         itemBuilder: (context, i) {
                           final p = c.taskList[i];
                           return ListTile(
-                            title: Text(p.title),
+                            title: Text(p.id),
                           );
                         }
                     )

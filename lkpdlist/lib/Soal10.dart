@@ -22,8 +22,8 @@ class batad extends StatelessWidget {
                     itemBuilder: (context, i) {
                       final e = c.emergencyContacts.entries.elementAt(i);
                       return ListTile(
-                        title: Text(e.key),
-                        subtitle: Text(e.value),
+                        title: Text(e.value),
+                        subtitle: Text(e.key),
                         leading: CircleAvatar(
                           child: Text('${i + 1}'),
                         ),
